@@ -1,4 +1,4 @@
-import { HashRouter as Router, Routes, Route, Navigate } from 'react-router-dom'
+import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom'
 import { I18nProvider } from './i18n'
 import { Layout } from './components/Layout'
 import { Home } from './pages/Home'
